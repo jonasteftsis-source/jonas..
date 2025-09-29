@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kita Wilde Spatzen</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-yellow-50 text-gray-800 font-sans">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-yellow-400 to-green-300 text-white shadow-md rounded-b-3xl">
+    <div class="container mx-auto flex justify-between items-center p-6">
+      <h1 class="text-3xl font-extrabold flex items-center gap-2">🐦 Kita Wilde Spatzen</h1>
+      <nav class="space-x-6 text-lg">
+        <a href="#about" class="hover:underline">Über uns</a>
+        <a href="#angebot" class="hover:underline">Angebot</a>
+        <a href="#team" class="hover:underline">Team</a>
+        <a href="#kontakt" class="hover:underline">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-b from-green-100 to-blue-100 py-20 text-center">
+    <h2 class="text-5xl font-extrabold mb-4 text-green-800">Willkommen bei den Wilden Spatzen</h2>
+    <p class="text-xl mb-6">Ein liebevoller Ort zum Spielen, Lernen und Wachsen</p>
+    <a href="#kontakt" class="bg-yellow-400 text-green-900 px-8 py-4 rounded-full shadow-lg hover:bg-yellow-500 font-bold">Jetzt anmelden</a>
+    <img src="https://cdn.pixabay.com/photo/2017/02/20/15/33/children-2089191_1280.png" alt="Kinder spielen" class="mx-auto mt-8 w-64">
+  </section>
+
+  <!-- Über uns -->
+  <section id="about" class="py-20 container mx-auto px-6 text-center">
+    <h3 class="text-4xl font-bold mb-8 text-green-700">Über uns</h3>
+    <p class="max-w-3xl mx-auto text-lg">
+      Unsere Kita ist bunt, herzlich und kreativ. Kinder entdecken bei uns Natur, Freundschaft und ihre eigenen Talente.
+    </p>
+  </section>
+
+  <!-- Angebot -->
+  <section id="angebot" class="bg-white py-20">
+    <div class="container mx-auto px-6">
+      <h3 class="text-4xl font-bold text-center mb-12 text-green-700">Unser Angebot</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-6 bg-yellow-100 rounded-3xl shadow-lg hover:shadow-xl transition">
+          <h4 class="text-2xl font-semibold mb-2">🌳 Naturpädagogik</h4>
+          <p>Tägliche Abenteuer draußen, Pflanzen und Tiere entdecken, Umwelt verstehen.</p>
+        </div>
+        <div class="p-6 bg-yellow-100 rounded-3xl shadow-lg hover:shadow-xl transition">
+          <h4 class="text-2xl font-semibold mb-2">🎨 Kreativität</h4>
+          <p>Malen, Basteln, Singen und Theater – wir fördern Fantasie und Ausdruck.</p>
+        </div>
+        <div class="p-6 bg-yellow-100 rounded-3xl shadow-lg hover:shadow-xl transition">
+          <h4 class="text-2xl font-semibold mb-2">💛 Individuelle Förderung</h4>
+          <p>Jedes Kind ist einzigartig. Wir begleiten es in seiner Entwicklung.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section id="team" class="py-20 container mx-auto px-6">
+    <h3 class="text-4xl font-bold text-center mb-12 text-green-700">Unser Team</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="text-center bg-green-50 rounded-3xl p-6 shadow">
+        <img src="https://cdn.pixabay.com/photo/2015/10/05/22/37/teacher-973998_1280.jpg" alt="Erzieherin 1" class="mx-auto rounded-full w-32 h-32 mb-4 object-cover">
+        <h4 class="text-2xl font-semibold">Anna</h4>
+        <p class="text-green-800">Leiterin</p>
+      </div>
+      <div class="text-center bg-green-50 rounded-3xl p-6 shadow">
+        <img src="https://cdn.pixabay.com/photo/2016/03/31/20/11/teacher-1299601_1280.png" alt="Erzieher 2" class="mx-auto rounded-full w-32 h-32 mb-4 object-cover">
+        <h4 class="text-2xl font-semibold">Max</h4>
+        <p class="text-green-800">Erzieher</p>
+      </div>
+      <div class="text-center bg-green-50 rounded-3xl p-6 shadow">
+        <img src="https://cdn.pixabay.com/photo/2016/11/29/03/52/teacher-1869769_1280.jpg" alt="Erzieherin 3" class="mx-auto rounded-full w-32 h-32 mb-4 object-cover">
+        <h4 class="text-2xl font-semibold">Lisa</h4>
+        <p class="text-green-800">Erzieherin</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontakt -->
+  <section id="kontakt" class="bg-green-100 py-20">
+    <div class="container mx-auto px-6">
+      <h3 class="text-4xl font-bold text-center mb-12 text-green-700">Kontakt</h3>
+      <div class="grid md:grid-cols-2 gap-8">
+        <form class="bg-white p-6 rounded-3xl shadow">
+          <div class="mb-4">
+            <label class="block mb-2">Name</label>
+            <input type="text" class="w-full border rounded-lg p-2" required>
+          </div>
+          <div class="mb-4">
+            <label class="block mb-2">E-Mail</label>
+            <input type="email" class="w-full border rounded-lg p-2" required>
+          </div>
+          <div class="mb-4">
+            <label class="block mb-2">Nachricht</label>
+            <textarea class="w-full border rounded-lg p-2" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="bg-yellow-400 text-green-900 px-6 py-3 rounded-full hover:bg-yellow-500 font-bold">Senden</button>
+        </form>
+        <div>
+          <p class="mb-4"><strong>Adresse:</strong> Musterstraße 1, 12345 Musterstadt</p>
+          <iframe class="w-full h-64 rounded-3xl shadow" src="https://maps.google.com/maps?q=Berlin&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-r from-green-300 to-yellow-400 text-green-900 text-center p-4">
+    <p>&copy; 2024 Kita Wilde Spatzen | <a href="#" class="underline">Impressum</a> | <a href="#" class="underline">Datenschutz</a></p>
+  </footer>
+
+</body>
+</html>
